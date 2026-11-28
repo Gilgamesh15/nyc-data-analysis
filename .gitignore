@@ -1,0 +1,5 @@
+# The CSV exceeds GitHub's 100 MB limit; unzip_data.py recreates it from the committed archive.
+data/*.csv
+.venv/
+.ipynb_checkpoints/
+.DS_Store

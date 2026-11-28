@@ -1,0 +1,25 @@
+[project]
+name = "introduction-to-data-analysis-python"
+version = "2026.2027.0"
+description = "Reproducible environment for the Introduction to Data Analysis with Python course"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "nbclient",
+    "nbconvert",
+    "nbformat",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "plotnine",
+    "polars[rtcompat]",
+    "pyarrow",
+    "pyyaml",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+]
+
+[tool.uv]
+package = false
