@@ -3,11 +3,11 @@
 Bartosz Wołek, Alexander Rosol, Antoni Grabowski, Michał Rawski.
 
 Which location, size, age and building characteristics are associated with the sale prices of 1–3 family
-homes in New York City, and how accurately can those prices be predicted? We compare a log-linear
-regression and a random forest against a borough-median baseline, and will test them on 2025 sales, which
+homes in New York City, and how accurately can those prices be predicted? We plan to compare a log-linear
+regression and a random forest against a borough-median baseline, then test them on 2025 sales, which
 stay sealed until after Review 3.
 
-**Work in progress:** sections 5–7 are not finished.
+**Work in progress:** sections 1–2 and a first look at prices; the rest of the EDA and the models come next.
 
 ## Files
 
@@ -31,4 +31,4 @@ stay sealed until after Review 3.
    uv run --frozen jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
    ```
 
-A run takes about 3 minutes, mostly the random forest, and needs about 4 GB of free memory.
+A run takes under a minute and needs about 4 GB of free memory.
